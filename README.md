@@ -9,7 +9,7 @@
 </div>
 
 
-#### ⚡ Records:
+
 <p>
   <a href="https://github.com/dufu1991">
     <picture>
